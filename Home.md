@@ -1,1 +1,1 @@
-Welcome to the ECT wiki!
+What is Entity Component Tree?
