@@ -17,6 +17,7 @@ It is recommended you create a brand-new method for each action you are subscrib
 To subscribe to an action, execute the `Subscribe` method on the action using the method you want to subscribe as the parameter.
 
 > `OnLand.Subscribe(OnLand)`
+
 > Note: A method can only subscribe to an action once, allowing you to subscribe to an action in an `OnUpdate()`.
 
 # Executing an Action
