@@ -5,6 +5,8 @@
 To create a component instance, you are going to use the built-in Unity Asset Menu
 To access this, simply right click in the Project View and hover over the "Create" option.
 
+> Note: Your component will only show up here if you gave it a `CreateAssetMenu` attribute, though in the future this requirement will be removed.
+
 ![image](https://user-images.githubusercontent.com/35436522/221725522-3de4a38b-41dd-4777-827a-73d127376674.png)
 
 Now find your component in this menu, click it, and give the instance a name.
