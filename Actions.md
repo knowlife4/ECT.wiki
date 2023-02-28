@@ -1,4 +1,4 @@
-Actions helps keep clutter down by allowing proper separation between systems.
+Actions help keep clutter down by allowing proper separation between systems.
 If you are familiar with C# delegates or actions, you will likely be familiar here as well.
 
 Actions can have methods subscribed to them, when the action is executed, all of the subscribed methods are executed.
