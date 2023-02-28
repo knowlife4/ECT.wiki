@@ -1,4 +1,4 @@
-## **WARNING: THIS IS AN ADVANCED TOPIC NOT RECOMMENDED FOR BEGINNERS**
+## **WARNING: NOT RECOMMENDED FOR BEGINNERS**
 
 Multithreaded code can be very important when dealing with large quantities of entities.
 
