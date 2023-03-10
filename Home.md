@@ -55,3 +55,7 @@ If you think anything here is hard to follow and can be improved, please create 
 [Concept](https://github.com/knowlife4/ECT/wiki/3.-Important-Concepts#validations)
 |
 [Design](https://github.com/knowlife4/ECT/wiki/5.-Component-and-System-Design#validations)
+|
+[SceneReference](https://github.com/knowlife4/ECT/wiki/5.-Component-and-System-Design#validating-a-scenereference)
+|
+[System](https://github.com/knowlife4/ECT/wiki/5.-Component-and-System-Design#validating-dependencies)
